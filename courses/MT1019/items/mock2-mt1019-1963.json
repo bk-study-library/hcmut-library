@@ -1,0 +1,24 @@
+{
+  "$schema": "../../../schema/item.schema.json",
+  "id": "mock2-mt1019-1963",
+  "course": "MT1019",
+  "type": "exam-solution",
+  "title": "MOCK2 MT1019 1963",
+  "lang": "vi",
+  "license": "CC-BY-SA-4.0",
+  "origin": "self-made",
+  "added": "2026-12-20",
+  "removed": false,
+  "term": "HK261",
+  "examKind": "ck",
+  "files": [
+    {
+      "name": "MT1019_exam-solution_mock2-mt1019-1963_HK261.pdf",
+      "size": 307647,
+      "sha256": "e77daa1e589e5394d8f73d2ceedd356f9e4aff73915664165801a418597ef178",
+      "mime": "application/pdf",
+      "quarantine": "pending/G3CoZWEeYY/MT1019_exam-solution_mock2-mt1019-1963_HK261.pdf",
+      "uploadSha256": "e77daa1e589e5394d8f73d2ceedd356f9e4aff73915664165801a418597ef178"
+    }
+  ]
+}
